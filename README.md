@@ -37,17 +37,17 @@ node serve.ts
 
 ## Layout
 
-- `game/index.html` — the page, its buttons and its tokens.
-- `game/src/main.js` — the session: phases, the loop, the wiring.
-- `game/src/puzzle.js` — the seven lantern fragments and settling.
-- `game/src/render.js` — the night sky, the lanterns, the breathing cue.
-- `game/src/breath.js` — the closing breathing cue.
-- `game/src/audio.js` — the soft hum and chimes, made with oscillators.
-- `game/src/input.js` — drag and keyboard turning.
-- `game/src/config.js` — the numbers that make it calm.
-- `game/src/random.js` — the seeded generator behind the sky.
-- `game/src/shots.js` — the staged scenes behind `?shot=`.
-- `main.ts` — the hand-in: copies `game/` and `screenshots/` and writes
+- `game/index.html`: the page, its buttons and its tokens.
+- `game/src/main.js`: the session, phases, the loop, the wiring.
+- `game/src/puzzle.js`: the seven lantern fragments and settling.
+- `game/src/render.js`: the night sky, the lanterns, the breathing cue.
+- `game/src/breath.js`: the closing breathing cue.
+- `game/src/audio.js`: the soft hum and chimes, made with oscillators.
+- `game/src/input.js`: drag and keyboard turning.
+- `game/src/config.js`: the numbers that make it calm.
+- `game/src/random.js`: the seeded generator behind the sky.
+- `game/src/shots.js`: the staged scenes behind `?shot=`.
+- `main.ts`: the hand-in, copies `game/` and `screenshots/` and writes
   `dossier.json`.
 
 ## License
